@@ -1,0 +1,6 @@
+{
+  "name": "Carrom Club",
+  "description": "A beautifully crafted Carrom game with dynamic 2D physics, vs AI mode, local pass-and-play, practice boards, custom stats, and interactive sound cues.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
